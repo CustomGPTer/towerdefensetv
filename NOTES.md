@@ -1,18 +1,12 @@
-Tower Defense TV 1.0.1: faults put right. Your stars, awards and saved games are kept.
+Tower Defense TV 1.0.2
 
-- A win now counts the moment it happens, even if you pause and leave before the result comes up.
-- The music plays again after START AGAIN from the pause screen.
-- With the TV remote, a tower or power you're waiting for becomes available as soon as you have the coins or it's ready, without closing the choices and opening them again.
-- BACK A WAVE is on the pause screen from the start, so the other choices no longer move under you.
-- Changing your name on a phone always works. Player 1 couldn't become Player 2.
-- Choosing another level while one is loading can't show the wrong map.
-- If you take over from the only player, you get their coins and towers, and the Gloam are only as strong as for one.
-- Closing the game and opening it again straight away no longer cuts the phones off or stops the music.
-- After winning a world, the map no longer jumps forward again when you go back to look at it.
-- An arrow held on a phone or a controller no longer sticks and moves the pause menu by itself.
-- An update that's cancelled and started again finishes properly, and a TV that's full says so.
-- Three smaller faults on the awards page and the phone page.
+Much easier, whether it's your first go or a game with the whole family.
 
-Needs Android 8 or later on Android TV, Google TV or Fire TV. Free, with no adverts, no account and nothing to buy.
+- More coins and lights to start with, longer between waves, and gentler early waves on every level. The same goes for Endless, Daily and Boss Rush.
+- It gets harder a little at a time, with no sudden jumps from one level to the next.
+- Playing with more people never makes it harder.
+- The first level teaches you as you play, on the TV and on your phone: where to build, when to upgrade, and how to use a Flare and a Barrier. Skip it from the pause screen, or with Skip on a phone.
+- A short tip when you lose, and the choice to try again on an easier difficulty.
+- Your stars, awards, stats and saved games are all kept.
 
-More: https://torusapps.com/towerdefensetv/
+Needs Android TV, Google TV or Fire TV with Android 8 or later. More at https://torusapps.com/towerdefensetv/
